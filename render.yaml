@@ -1,0 +1,34 @@
+# Render Blueprint — Daniela Quintero Boutique
+# Despliegue: Render Dashboard → "New" → "Blueprint" → selecciona este repo,
+# o usa la CLI: render blueprint launch
+#
+# Nota: los discos persistentes requieren un plan de pago (Starter o superior).
+# En plan gratuito el sistema de archivos es efímero y la base se pierde al reiniciar.
+services:
+  - type: web
+    name: daniela-quintero-boutique
+    runtime: node
+    plan: starter
+    region: oregon
+    buildCommand: npm install && npm run build
+    startCommand: npm run preview
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # ⚠️ Completa estos valores en el dashboard (marcados como "generate value" o manual):
+      - key: NUXT_PUBLIC_WHATSAPP_NUMBER
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: ADMIN_PASS
+        sync: false
+      - key: ADMIN_USER
+        value: admin
+      - key: DB_PATH
+        value: /var/data/store.db
+    disk:
+      name: sqlite-data
+      mountPath: /var/data
+      sizeGB: 1

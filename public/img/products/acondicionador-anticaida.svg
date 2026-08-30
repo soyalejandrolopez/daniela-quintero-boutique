@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Acondicionador Anticaída">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfe9d9"/>
+      <stop offset="100%" stop-color="#f1f6ed"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#glow)"/>
+  <circle cx="110" cy="130" r="170" fill="#ffffff" opacity="0.22"/>
+  <circle cx="706" cy="650" r="220" fill="#ffffff" opacity="0.16"/>
+  <circle cx="672" cy="112" r="64" fill="#ffffff" opacity="0.22"/>
+  <text x="400" y="424" font-size="300" text-anchor="middle" dominant-baseline="central">💇‍♀️</text>
+  <circle cx="400" cy="672" r="3" fill="#000000" opacity="0.2"/>
+  <text x="400" y="706" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="6" fill="#000000" opacity="0.32" text-anchor="middle">DANIELA QUINTERO</text>
+</svg>

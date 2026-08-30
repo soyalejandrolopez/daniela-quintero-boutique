@@ -1,0 +1,15 @@
+# Configuración de Cloudflare (wrangler) para la tienda.
+# - D1: base de datos SQLite serverless
+# - Deploy: wrangler pages deploy .output/public --project-name daniela-quintero-boutique
+
+name = "daniela-quintero-boutique"
+compatibility_date = "2026-08-04"
+
+# Salida del build de Nuxt con NITRO_PRESET=cloudflare_pages
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dq-boutique"
+database_id = "2ac4eeec-7189-4696-84dc-ab5a44b4f78b"
+migrations_dir = "migrations"

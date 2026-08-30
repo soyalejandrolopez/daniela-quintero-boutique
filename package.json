@@ -1,0 +1,33 @@
+{
+  "name": "daniela-quintero-boutique",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "generate:images": "node scripts/generate-images.mjs",
+    "generate:migration": "node scripts/generate-migration.mjs",
+    "build:cf": "NITRO_PRESET=cloudflare_pages nuxt build",
+    "cf:migrate": "wrangler d1 migrations apply dq-boutique --remote",
+    "cf:deploy": "wrangler pages deploy dist --project-name daniela-quintero-boutique",
+    "postinstall": "nuxt prepare"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "hono": "^4.13.0",
+    "jose": "^6.2.8",
+    "nuxt": "^3.21.10",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "wrangler": "^4.118.0"
+  },
+  "overrides": {
+    "vite": "7.3.6"
+  }
+}
